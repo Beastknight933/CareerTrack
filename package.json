@@ -1,0 +1,14 @@
+{
+  "name": "careertrack",
+  "version": "1.0.0",
+  "description": "Full-stack job portal and recruitment management system",
+  "private": true,
+  "scripts": {
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "test": "cd backend && npm test",
+    "build": "cd frontend && npm run build",
+    "seed": "cd backend && npm run seed",
+    "create-admin": "cd backend && npm run create-admin"
+  }
+}

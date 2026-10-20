@@ -1,0 +1,32 @@
+{
+  "name": "careertrack-backend",
+  "version": "1.0.0",
+  "description": "CareerTrack REST API backend built with Express and MongoDB",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "seed": "node ../scripts/seed-demo-data.js",
+    "create-admin": "node ../scripts/create-admin.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cookie-parser": "^1.4.6",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "express-rate-limit": "^7.3.1",
+    "express-validator": "^7.1.0",
+    "helmet": "^7.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.5.1"
+  },
+  "devDependencies": {
+    "mongodb-memory-server": "^9.4.0",
+    "supertest": "^7.0.0",
+    "vitest": "^1.6.0"
+  }
+}
