@@ -216,7 +216,10 @@ cp .env.example backend/.env
 ## 8. Administrator Provisioning & Seeder
 
 ### Option A: Seed Full Demo Dataset (Recommended for Viva Demo)
-Seeds an administrator account, 7 job openings across all publication states, 7 candidate applications spanning all 6 pipeline stages, and confidential recruitment notes:
+Seeds an administrator account, 7 job openings across all publication states, 7 candidate applications spanning all 6 pipeline stages, and confidential recruitment notes.
+
+> **Note on Demo Data:** The sample dataset (including job postings, descriptions, qualifications, candidate profiles, and cover letters) was created with the help of AI for development, testing, and viva demonstration purposes. No real personal or corporate data is included.
+
 ```bash
 cd backend
 npm run seed
